@@ -1,0 +1,29 @@
+.pageLayout {
+  background-color: white;
+  margin-top: $content-margin-top;
+}
+
+.filter-btn {
+  @extend .bg-green-1;
+  color: white !important;
+}
+
+.submit-btn {
+  background-color: $green-4 !important;
+  color: white !important;
+}
+
+.cancel-btn {
+  background-color: $error-color !important;
+  color: white !important;
+}
+
+.register-btn {
+  background-color: $light-blue !important;
+  color: white !important;
+}
+
+.reset-btn {
+  background-color: $warning-color !important;
+  color: black !important;
+}

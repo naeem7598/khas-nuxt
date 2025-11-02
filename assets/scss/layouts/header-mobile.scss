@@ -1,0 +1,12 @@
+.header-mobile {
+  height: $header-height;
+  width: 100%;
+  position: fixed;
+  top: 0;
+
+  .header-mobile-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

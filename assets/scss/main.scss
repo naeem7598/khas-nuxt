@@ -1,0 +1,22 @@
+@use "font";
+@use "variables" as *;
+@use "bootstrap";
+//@use "layouts/index";
+@use "override-primevue";
+//@use "component/index";
+@use "space";
+
+html {
+  direction: rtl
+}
+body {
+  font-family: 'IranSans';
+  direction: rtl;
+}
+
+a {
+  text-decoration: none;
+  //color: $gray-color-01;
+}
+
+

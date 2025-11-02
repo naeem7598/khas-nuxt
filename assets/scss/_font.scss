@@ -1,0 +1,36 @@
+@mixin set-src($path, $file-name, $formats) {
+  @each $format in $formats {
+    src: url('#{$path}/#{$file-name}.#{$format}');
+  }
+}
+
+@mixin set-fonts($family-name, $path, $list) {
+  @each $file-name, $font-details in $list {
+    $weight: nth($font-details, 1);
+    $formats: nth($font-details, 2);
+
+    @font-face {
+      font-family: $family-name;
+      font-style: normal;
+      font-weight: $weight;
+      @include set-src($path, $file-name, $formats);
+    }
+  }
+}
+
+@mixin get-font($type) {
+  @if ($type == 'title') {
+    font-size: .75rem;
+    color: $gray-color-01;
+  } @else if ($type == 'field') {
+    font-size: .78rem;
+    font-weight: normal;
+    color: $black-color;
+  }
+}
+
+@font-face {
+  font-family: 'IranSans';
+  src: url("../fonts/iranSans/IRANSansWebFaNum.ttf");
+}
+

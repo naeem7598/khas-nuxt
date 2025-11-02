@@ -1,0 +1,84 @@
+.navigation-container {
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  display: flex;
+  z-index: 10;
+  color: $gray-color-01;
+  font-size: 0.8rem;
+  background-color: transparent;
+
+  .nav-tabs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+    .khas-nav-item {
+      display: flex;
+      cursor: pointer;
+      flex: 1 1 0%;
+      height: 100%;
+      --tw-bg-opacity: 1;
+      align-items: flex-start;
+      background-color: rgb(255, 255, 255, 1);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+    }
+
+    .nav-link {
+      padding: 0.5rem 0.8rem;
+      border-radius: unset;
+      border: none;
+      border-top: 1px solid transparent;
+
+      i {
+        font-size: 1.2rem;
+        margin: 0;
+      }
+    }
+
+    .khas-nav-link {
+      display: flex;
+      flex: 1 1 0%;
+      flex-direction: column;
+      align-items: center;
+      padding-top: .25rem;
+      padding-bottom: .25rem;
+
+    }
+
+    .kas-logo-container {
+      position: relative;
+      height: 100%;
+      max-width: 83px;
+      flex: 1 1 0%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      //background-color: #ffff;
+      .fill-card {
+        fill: #ffff;
+      }
+
+      .circle {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        //background-color: transparent;
+        //backdrop-filter: blur(100px);
+        position: absolute;
+        //top: -50px;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+
+    .router-link-active {
+      color: $primary-color-500;
+      border-color: $primary-color-500;
+      transition: color 0.5s ease-in-out, border-top-color 0.5s ease-in-out;
+    }
+  }
+
+}
+

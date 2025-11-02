@@ -1,0 +1,88 @@
+// 20px = 1.25rem
+// 25px = 1.563rem
+// 35px = 2.188rem
+// 65px = 4.063rem
+// 90px = 5.625rem
+
+// page 
+$page-padding: 1.25rem;
+$list-layout-padding: .5rem;
+$page-border-radius: 1.25rem;
+$content-margin-top: 2rem;
+
+// app 
+$app-top-space: 1rem;
+$app-end-space: 1.563rem;
+$app-bottom-space: 2.188rem;
+$app-start-space: 1.563rem;
+
+// app-bar
+$app-bar-height: 5.625rem;
+$default-border-radius: .6rem;
+$breadcrumbs-height: 4.063rem;
+
+// nav-drawer
+$nav-drawer-min-width: 5.625rem;
+$nav-item-icon-size: 1.25rem;
+$nav-header-radius: 1.563rem;
+
+//height-width
+$header-height : 60px;
+$sidebar-width : 264px;
+
+
+
+$primary-color: #D28F4F;
+$primary-color-01: #074AEF;
+$primary-color-02: #8812FF;
+$primary-color-500: #2C92F2FF;
+$light-blue: #72bccf;
+
+$secondary-color: #9C6320;
+$secondary-color-01: #2ACB90;
+$secondary-color-02: #DF6E9E;
+
+$warning-color: #FFAA22;
+$error-color: #FF0043;
+$success-color: #23AD7A;
+
+$gradient-degree: 90deg;
+$gradient-01: linear-gradient($gradient-degree, $secondary-color-01 20%, $primary-color-01 80%);
+$gradient-01-0deg: linear-gradient(0, $primary-color-01 20%, $secondary-color-01 80%);
+
+$black-color: #0F1111;
+
+$gray-color-01: #777777;
+$gray-color-02: #D3D3D3;
+$gray-color-03: #EFEFEF;
+$gray-color-04: #F7F7F7;
+$gray-color-05: #e5e7eb;
+
+
+// new system font
+
+$menu-font-size: .8rem;
+
+
+// new system design colors
+
+$green-1: #426316;
+$green-2: #E0F2D3;
+$green-3: #f9fff3;
+$green-4: #89AA00;
+$green-5: #F9FFF3FF;
+
+$border-color: #C8CACC;
+$border-color-2: #D2D4D6;
+
+$blue-1: #CAF9F1;
+$blue-2: #CFE7FF;
+
+$purple-1: #EADFF7;
+
+$red-1: #FCD9D9;
+
+$brown-1: #F2E9DD;
+
+$black-1: #31352C;
+$black-2: #757C6B;

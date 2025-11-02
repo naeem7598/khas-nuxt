@@ -1,0 +1,72 @@
+//@import 'primeicons/primeicons.css';
+@use "variables" as *;
+.p-tabmenu{
+  width: 100%;
+}
+.p-tabmenu-nav  {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100%;
+  justify-content: space-between;
+  border: none;
+  background : none !important;
+}
+.p-tabmenuitem{
+  width: 100%;
+}
+.p-menuitem-link {
+  border: none;
+  padding: 5px 10px !important;
+
+}
+
+.p-highlight{
+  border-top: 1px solid ;
+  border-bottom: none;
+  border-color: $primary-color-500;
+  color: $primary-color-500;
+}
+.p-component:not(.pi) {
+  font-family: IranSans;
+}
+.p-carousel{
+  direction: ltr;
+}
+
+.p-card-body{
+  padding: 0;
+}
+.p-card-content{
+  padding: 0;
+}
+.p-carousel-indicator button {
+  border-radius: 50% !important;
+  width:10px;
+  height:10px;
+}
+.p-highlight {
+  border-top: none;
+}
+.p-float-label label {
+  right: 10px;
+}
+.p-inputmask{
+  direction: ltr;
+}
+.p-inputtext{
+  width:100%;
+}
+.p-password{
+  width: 100%;
+}
+.p-inputtext:-webkit-autofill {
+  background-color: #ffff !important;
+}
+.custom-otp-input {
+  width: 50px !important;
+  line-height: 40px;
+}
+.p-inputotp {
+  justify-content: center;
+  direction: ltr;
+}
